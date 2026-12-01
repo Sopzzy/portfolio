@@ -1,0 +1,28 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+.vercel/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Local one-off asset scripts (reference machine-specific paths)
+sope/copy_assets.js
+sope/make_assets.js
+sope/make_b64.js
+
+# Unused source images
+sope/src/assets/hero_portrait.png
+sope/src/assets/hero.png

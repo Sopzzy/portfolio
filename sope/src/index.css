@@ -1,0 +1,351 @@
+/* ==========================================================================
+   SOPE — PORTFOLIO DESIGN SYSTEM & GLOBAL CSS
+   ========================================================================== */
+
+:root {
+  /* Color Palette matching warm editorial stone reference */
+  --bg-primary: #D4D3CB;
+  --bg-arch: #C0BEB5;
+  --bg-card: #ECEAE3;
+  --bg-dark: #141414;
+  --bg-dark-hover: #262626;
+
+  --text-main: #141414;
+  --text-muted: #5A5954;
+  --text-light: #8E8D86;
+  --text-white: #F8F7F4;
+
+  --border-light: rgba(20, 20, 20, 0.12);
+  --border-strong: rgba(20, 20, 20, 0.22);
+  --border-dark: rgba(255, 255, 255, 0.14);
+
+  --accent-orange: #FF5A36;
+  --accent-green: #10B981;
+
+  /* Typography System — Single Constant Font Family for the Entire Site */
+  --font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-condensed: var(--font-family);
+  --font-serif: var(--font-family);
+  --font-body: var(--font-family);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smooth: transform 0.28s var(--ease-spring), opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.25s ease;
+  --transition-fast: transform 0.15s ease, opacity 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+/* Reset & Box Model */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  font-family: var(--font-family);
+  line-height: 1.5;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+button, input, select, textarea {
+  font-family: var(--font-family);
+}
+
+::selection {
+  background: var(--text-main);
+  color: var(--bg-primary);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: #B5B3AA;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9A988F;
+}
+
+/* Sleek Modal Scrollbar */
+.modal-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(20, 20, 20, 0.28) transparent;
+}
+
+.modal-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.modal-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+  margin: 28px 0;
+}
+
+.modal-scrollbar::-webkit-scrollbar-thumb {
+  background-color: rgba(20, 20, 20, 0.25);
+  border-radius: 9999px;
+}
+
+.modal-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(20, 20, 20, 0.5);
+}
+
+/* Typography Utility Classes — Unified Constant Font */
+.font-condensed {
+  font-family: var(--font-family) !important;
+}
+
+.font-serif {
+  font-family: var(--font-family) !important;
+}
+
+.font-body {
+  font-family: var(--font-family) !important;
+}
+
+/* Hero Dome Arch Architectural Mask — Fully Responsive for Mobile, Tablet & Desktop */
+.hero-arch-bg {
+  width: 100%;
+  max-width: 320px;
+  height: 400px;
+  background-color: var(--bg-arch);
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  border-bottom-left-radius: 160px;
+  border-bottom-right-radius: 160px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+@media (min-width: 640px) {
+  .hero-arch-bg {
+    max-width: 380px;
+    height: 470px;
+    border-bottom-left-radius: 190px;
+    border-bottom-right-radius: 190px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-arch-bg {
+    max-width: 440px;
+    height: 520px;
+    border-bottom-left-radius: 220px;
+    border-bottom-right-radius: 220px;
+  }
+}
+
+.hero-arch-inner {
+  width: 100%;
+  height: 100%;
+  border-top-left-radius: inherit;
+  border-top-right-radius: inherit;
+  border-bottom-left-radius: inherit;
+  border-bottom-right-radius: inherit;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
+}
+
+/* Primary Button Styling */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+  padding: 13px 26px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.14);
+}
+
+.btn-primary:hover {
+  background-color: var(--bg-dark-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.22);
+}
+
+.btn-primary .arrow-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  transition: var(--transition-smooth);
+}
+
+.btn-primary:hover .arrow-circle {
+  transform: translateX(3px);
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* Glass Floating Badge */
+.glass-pill {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroArchFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes modalBackdropFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalPopIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s var(--ease-spring) forwards;
+}
+
+.animate-hero-fade {
+  animation: heroFadeUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-hero-float {
+  animation: heroArchFloat 7s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-modal-backdrop {
+  animation: modalBackdropFade 0.25s ease-out forwards;
+}
+
+.animate-modal-pop {
+  animation: modalPopIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Scroll Reveal Utilities */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-100 { transition-delay: 100ms; }
+.reveal-delay-150 { transition-delay: 150ms; }
+.reveal-delay-200 { transition-delay: 200ms; }
+.reveal-delay-250 { transition-delay: 250ms; }
+.reveal-delay-300 { transition-delay: 300ms; }
+.reveal-delay-400 { transition-delay: 400ms; }
+.reveal-delay-500 { transition-delay: 500ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .animate-hero-fade,
+  .animate-hero-float {
+    animation: none !important;
+  }
+}
+
+/* Micro-interaction hover cards */
+.interactive-card {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.2s ease;
+  will-change: transform;
+}
+
+.interactive-card:hover {
+  transform: translateY(-5px);
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%23141414'/></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>SOPE — Frontend Developer &amp; UI/UX Designer</title>
+    <meta name="description" content="Building high-performance web applications and intuitive interfaces — Frontend Development and UI/UX Design that captivates, engages, and delivers results." />
+    
+    <!-- Google Fonts: Single Constant Font for the entire site -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN with custom config matching the design system -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+              body: ['"Plus Jakarta Sans"', 'sans-serif'],
+              condensed: ['"Plus Jakarta Sans"', 'sans-serif'],
+              serif: ['"Plus Jakarta Sans"', 'sans-serif'],
+            },
+            colors: {
+              bgPrimary: '#D4D3CB',
+              bgArch: '#C0BEB5',
+              bgCard: '#ECEAE3',
+              darkCharcoal: '#141414',
+              mutedGray: '#5A5954',
+              accentOrange: '#FF5A36',
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-[#D4D3CB] text-[#141414] antialiased selection:bg-[#141414] selection:text-[#D4D3CB]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

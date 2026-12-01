@@ -1,0 +1,11 @@
+{
+  "name": "sope-portfolio-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SOPE — Frontend Developer & UI/UX Designer Portfolio",
+  "scripts": {
+    "dev": "npm --prefix sope run dev",
+    "build": "npm --prefix sope run build",
+    "preview": "npm --prefix sope run preview"
+  }
+}
