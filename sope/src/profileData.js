@@ -27,9 +27,10 @@ export const profileData = {
     { value: '50', label: 'Clients worldwide' },
   ],
   githubUrl: 'https://github.com/Sopzzy',
-  // TODO: add LinkedIn, X and Instagram profile URLs here once available.
+  linkedinUrl: 'https://www.linkedin.com/in/mosopefoluwa-agbebi-42a127267',
   socials: [
-    { name: 'Behance', href: 'https://www.behance.net/mosopefagbebi' },
+    { name: 'LinkedIn', href: 'https://www.linkedin.com/in/mosopefoluwa-agbebi-42a127267' },
     { name: 'GitHub', href: 'https://github.com/Sopzzy' },
+    { name: 'Behance', href: 'https://www.behance.net/mosopefagbebi' },
   ],
 };
