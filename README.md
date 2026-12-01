@@ -2,7 +2,7 @@
 
 Personal portfolio of **Agbebi Mosopefoluwa (Sope)**, a UI/UX Designer and Frontend Developer based in Lagos, Nigeria.
 
-**Live site:** [mosopefoluwa.vercel.app](https://mosopefoluwa.vercel.app)
+**Live site:** [mosopefoluwa.vercel.app](https://mosopefoluwa.vercel.app) · **Source:** [github.com/Sopzzy/portfolio](https://github.com/Sopzzy/portfolio)
 
 The site showcases selected frontend projects, each with a case-study modal (challenge, solution, deliverables, colour palette) and a link to the live app.
 
