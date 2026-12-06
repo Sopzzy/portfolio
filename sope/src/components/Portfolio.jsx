@@ -10,6 +10,7 @@ import {
   luxebeautyImg,
   skycastImg,
   spotlessImg,
+  plusoneImg,
 } from '../assetsData';
 import { profileData } from '../profileData';
 
@@ -17,6 +18,35 @@ export default function Portfolio({ onSelectProject }) {
   const [activeFilter, setActiveFilter] = useState('ALL');
 
   const projects = [
+    {
+      id: 'plusone',
+      title: 'PLUSONE',
+      subtitle: 'Companion Booking Platform for Lagos',
+      year: '2026',
+      category: 'Full-Stack Web App',
+      filter: 'WEB APPS',
+      liveUrl: 'https://plusone-xi.vercel.app/',
+      image: plusoneImg,
+      summary:
+        'A full-stack booking platform where guests find a friendly, platonic companion for weddings, dinners, birthdays and film nights in Lagos, with companion, customer and admin dashboards.',
+      challenge:
+        'Booking a stranger as company needs trust: verified identities, clear availability, safe public venues and a review team that can step in, all on top of an existing live database.',
+      solution:
+        'Built a Next.js 16 app on Supabase with row-level security and database functions: ID verification, weekly companion availability enforced in the database, booking requests, reviews, reports and an admin console.',
+      details: {
+        client: 'PlusOne (own product)',
+        role: 'Full-Stack Developer & UI/UX',
+        deliverables: [
+          'Next.js 16 App Router + TypeScript',
+          'Supabase Auth, RLS & Postgres Functions',
+          'Companion ID Verification & Availability',
+          'Customer, Companion & Admin Dashboards',
+        ],
+        metrics: 'Live Database • 3 Dashboards',
+        colors: ['#3B0F2E', '#1D0716', '#FDFAF5', '#FF7A6B', '#FFFFFF'],
+        fonts: ['Gloock', 'Figtree'],
+      },
+    },
     {
       id: 'wanderlust',
       title: 'WANDERLUST',
