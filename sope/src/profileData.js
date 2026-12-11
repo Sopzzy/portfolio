@@ -21,7 +21,7 @@ export const profileData = {
   location: 'Lagos, Nigeria / Worldwide Remote',
   email: 'agbebimosopefoluwa@gmail.com',
   stats: [
-    { value: '4+', label: 'Years Experience' },
+    { value: '15+', label: 'Years Experience' },
     { value: '280+', label: 'Projects Delivered' },
     { value: '*99%', label: 'Client Satisfaction' },
     { value: '50', label: 'Clients worldwide' },
