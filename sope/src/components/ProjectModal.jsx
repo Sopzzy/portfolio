@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { HugeiconsIcon } from '@hugeicons/react';
+import BrowserMockup from './BrowserMockup';
 import {
   Cancel01Icon,
   ArrowUpRight01Icon,
@@ -78,12 +79,16 @@ export default function ProjectModal({ project, onClose, onOpenContact }) {
 
         {/* Hero Visual Preview */}
         <div className="w-full h-[200px] sm:h-[320px] md:h-[400px] rounded-xl sm:rounded-2xl overflow-hidden mb-6 sm:mb-8 bg-[#151515] relative shadow-lg">
-          <img
-            src={project.image}
-            alt={project.title}
-            decoding="async"
-            className="w-full h-full object-cover"
-          />
+          <div className="absolute inset-x-3 top-3 -bottom-2 sm:inset-x-6 sm:top-6 md:inset-x-8 md:top-8">
+            <BrowserMockup
+              shot={project.shot}
+              url={project.liveUrl}
+              title={project.title}
+              loading="eager"
+              sizes="(min-width: 1024px) 880px, calc(100vw - 64px)"
+              className="rounded-t-lg"
+            />
+          </div>
         </div>
 
         {/* Quick Specs Grid */}

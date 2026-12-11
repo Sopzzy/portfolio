@@ -6,12 +6,13 @@ import {
   CodeIcon,
 } from '@hugeicons/core-free-icons';
 import {
-  wanderlustImg,
-  luxebeautyImg,
-  skycastImg,
-  spotlessImg,
-  plusoneImg,
+  wanderlustShot,
+  luxebeautyShot,
+  skycastShot,
+  spotlessShot,
+  plusoneShot,
 } from '../assetsData';
+import BrowserMockup from './BrowserMockup';
 import { profileData } from '../profileData';
 
 export default function Portfolio({ onSelectProject }) {
@@ -26,7 +27,7 @@ export default function Portfolio({ onSelectProject }) {
       category: 'Full-Stack Web App',
       filter: 'WEB APPS',
       liveUrl: 'https://plusone-xi.vercel.app/',
-      image: plusoneImg,
+      shot: plusoneShot,
       summary:
         'A full-stack booking platform where guests find a friendly, platonic companion for weddings, dinners, birthdays and film nights in Lagos, with companion, customer and admin dashboards.',
       challenge:
@@ -55,7 +56,7 @@ export default function Portfolio({ onSelectProject }) {
       category: 'Frontend Development',
       filter: 'FRONTEND',
       liveUrl: 'https://wanderlust-phi-bay.vercel.app/',
-      image: wanderlustImg,
+      shot: wanderlustShot,
       summary:
         'A high-performance, responsive adventure travel web application built with clean frontend architecture, interactive trip filters, dynamic video hero backgrounds, and booking funnels.',
       challenge:
@@ -84,7 +85,7 @@ export default function Portfolio({ onSelectProject }) {
       category: 'Frontend Development',
       filter: 'FRONTEND',
       liveUrl: 'https://luxebeauty-sand.vercel.app/',
-      image: luxebeautyImg,
+      shot: luxebeautyShot,
       summary:
         'A modern e-commerce storefront web application engineered with client-side shopping cart state, dynamic category filters, persistent wishlist, and quick-view modals.',
       challenge:
@@ -113,7 +114,7 @@ export default function Portfolio({ onSelectProject }) {
       category: 'Frontend Web App',
       filter: 'WEB APPS',
       liveUrl: 'https://skycastweather-sooty.vercel.app/',
-      image: skycastImg,
+      shot: skycastShot,
       summary:
         'A real-time weather web application engineered with dynamic forecast states, interactive radar views, predictive rain alerts, and browser notifications.',
       challenge:
@@ -142,7 +143,7 @@ export default function Portfolio({ onSelectProject }) {
       category: 'Frontend Development',
       filter: 'FRONTEND',
       liveUrl: 'https://spotless-flax.vercel.app/',
-      image: spotlessImg,
+      shot: spotlessShot,
       summary:
         'An on-demand service web application featuring a streamlined 3-step pickup booking scheduler, interactive pricing calculator, and clean responsive interface.',
       challenge:
@@ -232,15 +233,18 @@ export default function Portfolio({ onSelectProject }) {
               {/* Media Card Preview */}
               <div
                 onClick={() => onSelectProject(project)}
-                className="w-full h-[250px] sm:h-[380px] md:h-[460px] lg:h-[560px] rounded-2xl sm:rounded-3xl overflow-hidden relative bg-[#151515] mb-4 sm:mb-5 shadow-sm hover:shadow-2xl transition-all duration-500 cursor-pointer"
+                className="w-full h-[250px] sm:h-[380px] md:h-[460px] lg:h-[560px] rounded-2xl sm:rounded-3xl overflow-hidden relative bg-[#151515] bg-[radial-gradient(120%_80%_at_50%_0%,rgba(255,255,255,0.10),transparent_60%)] mb-4 sm:mb-5 shadow-sm hover:shadow-2xl transition-all duration-500 cursor-pointer"
               >
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  loading="lazy"
-                  decoding="async"
-                  className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-700 ease-out will-change-transform"
-                />
+                {/* Desktop browser mockup of the live site, bleeding off the card's bottom edge */}
+                <div className="absolute inset-x-4 top-4 -bottom-3 sm:inset-x-8 sm:top-8 md:inset-x-12 md:top-10 lg:inset-x-16 lg:top-12 group-hover:-translate-y-1.5 transition-transform duration-700 ease-out will-change-transform">
+                  <BrowserMockup
+                    shot={project.shot}
+                    url={project.liveUrl}
+                    title={project.title}
+                    sizes="(min-width: 1280px) 1090px, (min-width: 768px) calc(100vw - 160px), calc(100vw - 64px)"
+                    className="rounded-t-lg sm:rounded-t-xl"
+                  />
+                </div>
 
                 {/* Desktop Hover Action Pills */}
                 <div className="hidden sm:flex absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 pointer-events-none group-hover:pointer-events-auto transition-opacity duration-300 items-center justify-center gap-3 p-4">

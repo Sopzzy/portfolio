@@ -15,7 +15,7 @@ export default function ContactModal({ isOpen, onClose }) {
     name: '',
     email: '',
     service: 'Frontend Development',
-    budget: '$15k - $30k',
+    budget: '$1k - $2.5k',
     timeline: 'Within 1-2 Months',
     message: '',
   });
@@ -69,7 +69,7 @@ export default function ContactModal({ isOpen, onClose }) {
     'Design System & Components',
   ];
 
-  const budgets = ['$5k - $15k', '$15k - $30k', '$30k+'];
+  const budgets = ['$300 - $1k', '$1k - $2.5k', '$2.5k+'];
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 overflow-hidden">
